@@ -1,0 +1,480 @@
+/* Complete page layout restoration */
+#root {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  text-align: left;
+  border: 0 !important;
+}
+
+body::before { display: none; }
+
+body {
+  background: #f4f1ea !important;
+  color: #1f211c;
+}
+
+.home-shell,
+.menu-shell,
+.detail-shell {
+  min-height: 100vh;
+  background: #f5f1e8 !important;
+}
+
+.home-nav,
+.menu-nav,
+.detail-nav {
+  max-width: 1180px;
+  height: 82px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.home-nav div,
+.menu-nav div {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.home-nav a,
+.menu-nav a,
+.detail-nav a,
+.role-actions a,
+.role-specific-nav a,
+.hero-button {
+  text-decoration: none;
+}
+
+.home-nav a,
+.menu-nav a,
+.detail-nav a {
+  color: #39443a;
+  font-weight: 700;
+}
+
+.brand {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  letter-spacing: -0.04em;
+}
+
+.hero-section {
+  max-width: 1180px;
+  min-height: calc(100vh - 82px);
+  margin: 0 auto;
+  padding: 60px 32px;
+  display: grid;
+  grid-template-columns: 1fr 0.75fr;
+  align-items: center;
+  gap: 60px;
+  box-sizing: border-box;
+}
+
+.hero-section h1 {
+  max-width: 700px;
+  margin: 12px 0 22px;
+  color: #273127;
+  font-family: Georgia, serif;
+  font-size: clamp(64px, 9vw, 112px);
+  line-height: 0.88;
+  letter-spacing: -0.06em;
+  text-align: left;
+}
+
+.hero-section > div:first-child > p:not(.eyebrow) {
+  max-width: 520px;
+  margin: 0 0 28px;
+  color: #74796e;
+  font-size: 20px;
+}
+
+.hero-button {
+  display: inline-flex;
+}
+
+.hero-art {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50% 50% 18px 18px;
+  color: #fff4df;
+  background: #9c6341;
+  box-shadow: inset 0 0 0 18px rgba(255, 255, 255, 0.08);
+}
+
+.hero-art span {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+}
+
+.hero-art strong {
+  font-family: Georgia, serif;
+  font-size: clamp(54px, 7vw, 90px);
+  color: #fff4df;
+}
+
+.hero-art small { font-size: 16px; }
+
+.dashboard-shell {
+  min-height: 100vh;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 32px;
+  box-sizing: border-box;
+  background: #f5f1e8 !important;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.dashboard-header h1 {
+  text-align: left;
+}
+
+.role-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.auth-card {
+  width: min(420px, 100%);
+  display: grid;
+  gap: 18px;
+  padding: 42px;
+  box-sizing: border-box;
+}
+
+.auth-card label {
+  display: grid;
+  gap: 7px;
+  text-align: left;
+}
+
+.profile-card {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 18px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.profile-card h2 { text-align: left; }
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.dashboard-grid article {
+  min-height: 180px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.role-specific-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.menu-shell { padding-bottom: 60px; }
+
+.menu-nav { border-bottom: 1px solid #ddd6c8; }
+
+.menu-header {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 32px 20px;
+  text-align: left;
+}
+
+.menu-header h1 {
+  margin: 5px 0;
+  font-size: clamp(48px, 7vw, 74px);
+  text-align: left;
+}
+
+.menu-tools {
+  max-width: 1180px;
+  margin: 10px auto 28px;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+.food-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.food-card {
+  overflow: hidden;
+  color: #273127;
+  text-decoration: none;
+  text-align: left;
+}
+
+.food-image,
+.detail-image {
+  display: grid;
+  place-items: center;
+  height: 230px;
+  background: #dfd5c2;
+}
+
+.food-image img,
+.detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.food-card-body { padding: 18px; }
+
+.detail-shell { padding-bottom: 60px; }
+.detail-nav { border-bottom: 1px solid #ddd6c8; }
+
+.detail-card {
+  max-width: 1180px;
+  margin: 50px auto;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 44px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.detail-image { height: 520px; }
+.detail-copy { align-self: center; }
+
+.detail-copy h1 {
+  margin: 10px 0 16px;
+  font-size: clamp(48px, 7vw, 78px);
+  line-height: 0.95;
+  text-align: left;
+}
+
+.food-admin-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 140px;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.food-admin-form textarea {
+  min-height: 80px;
+  grid-column: span 2;
+}
+
+.admin-food-list,
+.cart-items,
+.order-detail-items,
+.order-list,
+.table-list {
+  display: grid;
+  gap: 10px;
+}
+
+.admin-food-list article {
+  display: grid;
+  grid-template-columns: 74px 1fr 110px auto;
+  align-items: center;
+  gap: 14px;
+  padding: 10px;
+  text-align: left;
+}
+
+.cart-layout,
+.order-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 18px;
+}
+
+.cart-items article {
+  display: grid;
+  grid-template-columns: 76px 1fr 110px auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  text-align: left;
+}
+
+.cart-summary {
+  height: fit-content;
+  padding: 22px;
+  text-align: left;
+}
+
+.quantity-control {
+  display: grid;
+  grid-template-columns: 30px 36px 30px;
+  align-items: center;
+  text-align: center;
+}
+
+.order-list article {
+  display: grid;
+  grid-template-columns: 1fr 120px auto;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  text-align: left;
+}
+
+.order-detail-items article {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  text-align: left;
+}
+
+.resource-form,
+.table-form,
+.resource-grid,
+.setup-section {
+  box-sizing: border-box;
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.resource-card {
+  min-height: 120px;
+  padding: 18px;
+  text-align: left;
+}
+
+.resource-form {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr auto;
+  gap: 10px;
+}
+
+.table-form {
+  grid-template-columns: 1fr 140px 180px auto;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 1fr 120px 110px auto;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.auth-card {
+  width: min(420px, 100%);
+  display: grid;
+  gap: 18px;
+  padding: 42px;
+  box-sizing: border-box;
+}
+
+.auth-card label {
+  display: grid;
+  gap: 7px;
+  text-align: left;
+}
+
+@media (max-width: 800px) {
+  .hero-section,
+  .detail-card,
+  .cart-layout,
+  .order-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    gap: 32px;
+    padding: 40px 20px;
+  }
+
+  .hero-section h1 { font-size: 58px; }
+  .hero-art { max-height: 420px; }
+
+  .food-grid,
+  .dashboard-grid,
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-tools,
+  .food-admin-form {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-image { height: 330px; }
+
+  .admin-food-list article,
+  .cart-items article {
+    grid-template-columns: 74px 1fr;
+  }
+
+  .order-list article {
+    grid-template-columns: 1fr auto;
+  }
+
+  .profile-card {
+    grid-template-columns: auto 1fr;
+  }
+
+  .dashboard-header,
+  .home-nav,
+  .menu-nav,
+  .detail-nav {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}

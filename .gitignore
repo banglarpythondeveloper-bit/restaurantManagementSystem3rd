@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.sqlite3-journal
+venv/
+project/node_modules/
+project/dist/
+.env
+.env.*
+.DS_Store

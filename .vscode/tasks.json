@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Django server",
+			"type": "shell",
+			"command": "& 'd:\\RestaurantManagementSystem\\venv\\Scripts\\python.exe' 'd:\\RestaurantManagementSystem\\backend\\manage.py' runserver",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Vite server",
+			"type": "shell",
+			"command": "Set-Location 'd:\\RestaurantManagementSystem\\project'; npm run dev",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

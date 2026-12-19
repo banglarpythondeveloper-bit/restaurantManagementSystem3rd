@@ -1,0 +1,192 @@
+:root,
+:root[data-theme="garden"] {
+  --garden-green: #1f6a50;
+  --garden-green-light: #74a67c;
+  --garden-green-pale: #dfece2;
+  --garden-white: #fdfcf8;
+  --garden-blue: #2f5f78;
+  --garden-blue-light: #dceaf0;
+  --garden-accent: #c58a44;
+  --ink: #18352b;
+  --muted: #66766f;
+  --cream: #f6f7f1;
+  --paper: #fdfcf8;
+  --line: #dde6df;
+  --navy: #1f6a50;
+  --navy-2: #2f5f78;
+  --terracotta: #c58a44;
+  --green: #3f8062;
+  --danger: #a65a52;
+}
+
+:root[data-theme="garden"] body,
+body:has(:root[data-theme="garden"]),
+:root[data-theme="garden"] .auth-shell,
+:root[data-theme="garden"] .home-shell,
+:root[data-theme="garden"] .menu-shell,
+:root[data-theme="garden"] .detail-shell,
+:root[data-theme="garden"] .dashboard-shell,
+:root[data-theme="garden"] .setup-shell {
+  background:
+    linear-gradient(135deg, rgba(223, 236, 226, 0.55), transparent 42%),
+    #f6f7f1 !important;
+  color: #18352b;
+}
+
+:root[data-theme="garden"] .brand,
+:root[data-theme="garden"] h1,
+:root[data-theme="garden"] h2,
+:root[data-theme="garden"] h3 {
+  color: #18352b;
+}
+
+:root[data-theme="garden"] .primary-button,
+:root[data-theme="garden"] .cart-summary .primary-button,
+:root[data-theme="garden"] .profile-avatar,
+:root[data-theme="garden"] .dashboard-grid article,
+:root[data-theme="garden"] .dashboard-grid article:nth-child(n) {
+  background: #1f6a50 !important;
+  color: #fff !important;
+  border-color: #1f6a50;
+}
+
+:root[data-theme="garden"] .dashboard-grid article:nth-child(2) {
+  background: #74a67c !important;
+  color: #18352b !important;
+  border-color: #74a67c;
+}
+
+:root[data-theme="garden"] .dashboard-grid article:nth-child(3) {
+  background: #dceaf0 !important;
+  color: #18352b !important;
+  border-color: #b8d0da;
+}
+
+:root[data-theme="garden"] .dashboard-grid article:nth-child(n+4) {
+  background: #2f5f78 !important;
+  color: #fff !important;
+  border-color: #2f5f78;
+}
+
+:root[data-theme="garden"] .secondary-button,
+:root[data-theme="garden"] .role-actions a,
+:root[data-theme="garden"] .role-actions button,
+:root[data-theme="garden"] .role-specific-nav a,
+:root[data-theme="garden"] .admin-food-actions button,
+:root[data-theme="garden"] .quantity-control button {
+  background: #dfece2 !important;
+  color: #1f6a50 !important;
+  border: 1px solid #b9d0bf;
+}
+
+:root[data-theme="garden"] .primary-button:hover,
+:root[data-theme="garden"] .secondary-button:hover,
+:root[data-theme="garden"] .role-actions a:hover,
+:root[data-theme="garden"] .role-specific-nav a:hover {
+  filter: brightness(0.96);
+}
+
+:root[data-theme="garden"] .auth-card,
+:root[data-theme="garden"] .profile-card,
+:root[data-theme="garden"] .setup-section,
+:root[data-theme="garden"] .resource-card,
+:root[data-theme="garden"] .table-row,
+:root[data-theme="garden"] .food-card,
+:root[data-theme="garden"] .detail-card,
+:root[data-theme="garden"] .admin-food-list article,
+:root[data-theme="garden"] .cart-items article,
+:root[data-theme="garden"] .order-list article,
+:root[data-theme="garden"] .order-detail-items article,
+:root[data-theme="garden"] .empty-cart {
+  border-color: #d6e2d8;
+  background: #fdfcf8;
+  box-shadow: 0 8px 24px rgba(31, 106, 80, 0.08);
+}
+
+:root[data-theme="garden"] .profile-card .role-badge,
+:root[data-theme="garden"] .available-label,
+:root[data-theme="garden"] .status-ready,
+:root[data-theme="garden"] .status-completed,
+:root[data-theme="garden"] .status-available {
+  background: #dfece2;
+  color: #1f6a50;
+}
+
+:root[data-theme="garden"] .cart-summary {
+  background: #2f5f78 !important;
+  color: #fff;
+}
+
+:root[data-theme="garden"] .cart-summary .primary-button {
+  background: #c58a44 !important;
+  color: #fff !important;
+  border-color: #c58a44;
+}
+
+:root[data-theme="garden"] .eyebrow,
+:root[data-theme="garden"] .food-card-body p,
+:root[data-theme="garden"] .admin-food-list article p,
+:root[data-theme="garden"] .cart-items article p {
+  color: #c58a44 !important;
+}
+
+:root[data-theme="garden"] .hero-art,
+:root[data-theme="garden"] .food-image,
+:root[data-theme="garden"] .detail-image,
+:root[data-theme="garden"] .admin-food-thumb,
+:root[data-theme="garden"] .cart-thumb {
+  background: #dceaf0;
+}
+
+:root[data-theme="garden"] .hero-art {
+  background: #74a67c;
+  color: #fff;
+}
+
+:root[data-theme="garden"] .auth-card input:focus,
+:root[data-theme="garden"] .resource-form input:focus,
+:root[data-theme="garden"] .resource-form select:focus,
+:root[data-theme="garden"] .menu-tools input:focus,
+:root[data-theme="garden"] .menu-tools select:focus,
+:root[data-theme="garden"] .food-admin-form input:focus,
+:root[data-theme="garden"] .food-admin-form select:focus,
+:root[data-theme="garden"] .food-admin-form textarea:focus {
+  border-color: #74a67c;
+  box-shadow: 0 0 0 3px rgba(116, 166, 124, 0.16);
+}
+
+:root[data-theme="previous"] {
+  --ink: #172238;
+  --muted: #68758a;
+  --cream: #f7f5ef;
+  --paper: #ffffff;
+  --line: #e4e7ec;
+  --navy: #17324d;
+  --navy-2: #244b68;
+  --terracotta: #bc6c3d;
+  --green: #4e7358;
+}
+
+.theme-toggle {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 10000;
+  min-height: 40px;
+  border: 1px solid #b9d0bf;
+  border-radius: 999px;
+  padding: 9px 14px;
+  background: #fdfcf8;
+  color: #1f6a50;
+  box-shadow: 0 8px 22px rgba(31, 106, 80, 0.16);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+:root[data-theme="previous"] .theme-toggle {
+  border-color: #d4dce4;
+  background: #fff;
+  color: #17324d;
+}
+
+/* Food doodle background removed. */
